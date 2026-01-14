@@ -1,0 +1,19 @@
+package runner;
+
+import org.junit.runner.RunWith;
+import io.cucumber.junit.Cucumber;
+import io.cucumber.junit.CucumberOptions;
+
+@RunWith(Cucumber.class)
+@CucumberOptions(
+        features = "src/test/resources/features",
+        glue = "steps",
+        plugin = {
+                "pretty",
+                "html:build/reports/cucumber-html",
+                "json:build/reports/cucumber.json",
+                "junit:build/reports/cucumber.xml"
+        }
+)
+public class TestRunner {
+}

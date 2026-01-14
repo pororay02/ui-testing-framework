@@ -1,0 +1,18 @@
+
+yScenario: Successful login (Positive)                            [90m# src/test/resources/features/login.feature:3[0m
+Navigating to login page...
+à  [32mGiven [0m[32muser is on login page[0m                                    [90m# steps.LoginSteps.user_is_on_login_page()[0m
+ÿ  [32mWhen [0m[32muser enters username [0m[32m[1m"validUser"[0m[32m and password [0m[32m[1m"validPass"[0m [90m# steps.LoginSteps.user_enters_username_and_password(java.lang.String,java.lang.String)[0m
+ç  [32mThen [0m[32mlogin should be successful[0m                                [90m# steps.LoginSteps.login_should_be_successful()[0m
+
+yScenario: Login with invalid credentials (Negative)              [90m# src/test/resources/features/login.feature:8[0m
+Navigating to login page...
+à  [32mGiven [0m[32muser is on login page[0m                                    [90m# steps.LoginSteps.user_is_on_login_page()[0m
+ÿ  [32mWhen [0m[32muser enters username [0m[32m[1m"wrongUser"[0m[32m and password [0m[32m[1m"wrongPass"[0m [90m# steps.LoginSteps.user_enters_username_and_password(java.lang.String,java.lang.String)[0m
+Æ  [32mThen [0m[32mlogin should fail with message [0m[32m[1m"Invalid credentials"[0m      [90m# steps.LoginSteps.login_should_fail_with_message(java.lang.String)[0m
+
+xScenario: Login with empty fields (Boundary)                   [90m# src/test/resources/features/login.feature:13[0m
+Navigating to login page...
+Ü  [32mGiven [0m[32muser is on login page[0m                                  [90m# steps.LoginSteps.user_is_on_login_page()[0m
+÷  [32mWhen [0m[32muser enters username [0m[32m[1m""[0m[32m and password [0m[32m[1m""[0m                 [90m# steps.LoginSteps.user_enters_username_and_password(java.lang.String,java.lang.String)[0m
+¨  [32mThen [0m[32mlogin should fail with message [0m[32m[1m"Fields cannot be empty"[0m [90m# steps.LoginSteps.login_should_fail_with_message(java.lang.String)[0m

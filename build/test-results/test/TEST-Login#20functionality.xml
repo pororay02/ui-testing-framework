@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Login functionality" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-01-14T02:11:58.701Z" hostname="DESKTOP-99IKJL" time="0.096">
+  <properties/>
+  <testcase name="Successful login (Positive)" classname="Login functionality" time="0.082"/>
+  <testcase name="Login with invalid credentials (Negative)" classname="Login functionality" time="0.007"/>
+  <testcase name="Login with empty fields (Boundary)" classname="Login functionality" time="0.006"/>
+  <system-out><![CDATA[
+Scenario: Successful login (Positive)                            ?[90m# src/test/resources/features/login.feature:3?[0m
+Navigating to login page...
+  ?[32mGiven ?[0m?[32muser is on login page?[0m                                    ?[90m# steps.LoginSteps.user_is_on_login_page()?[0m
+  ?[32mWhen ?[0m?[32muser enters username ?[0m?[32m?[1m"validUser"?[0m?[32m and password ?[0m?[32m?[1m"validPass"?[0m ?[90m# steps.LoginSteps.user_enters_username_and_password(java.lang.String,java.lang.String)?[0m
+  ?[32mThen ?[0m?[32mlogin should be successful?[0m                                ?[90m# steps.LoginSteps.login_should_be_successful()?[0m
+
+Scenario: Login with invalid credentials (Negative)              ?[90m# src/test/resources/features/login.feature:8?[0m
+Navigating to login page...
+  ?[32mGiven ?[0m?[32muser is on login page?[0m                                    ?[90m# steps.LoginSteps.user_is_on_login_page()?[0m
+  ?[32mWhen ?[0m?[32muser enters username ?[0m?[32m?[1m"wrongUser"?[0m?[32m and password ?[0m?[32m?[1m"wrongPass"?[0m ?[90m# steps.LoginSteps.user_enters_username_and_password(java.lang.String,java.lang.String)?[0m
+  ?[32mThen ?[0m?[32mlogin should fail with message ?[0m?[32m?[1m"Invalid credentials"?[0m      ?[90m# steps.LoginSteps.login_should_fail_with_message(java.lang.String)?[0m
+
+Scenario: Login with empty fields (Boundary)                   ?[90m# src/test/resources/features/login.feature:13?[0m
+Navigating to login page...
+  ?[32mGiven ?[0m?[32muser is on login page?[0m                                  ?[90m# steps.LoginSteps.user_is_on_login_page()?[0m
+  ?[32mWhen ?[0m?[32muser enters username ?[0m?[32m?[1m""?[0m?[32m and password ?[0m?[32m?[1m""?[0m                 ?[90m# steps.LoginSteps.user_enters_username_and_password(java.lang.String,java.lang.String)?[0m
+  ?[32mThen ?[0m?[32mlogin should fail with message ?[0m?[32m?[1m"Fields cannot be empty"?[0m ?[90m# steps.LoginSteps.login_should_fail_with_message(java.lang.String)?[0m
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
